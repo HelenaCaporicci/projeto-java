@@ -1,6 +1,3 @@
-# projeto-java
-
-
 # Projeto sobre a franquia do Senhor dos Anéis
 
 ## **DIAGRAMA DE CLASSES**
@@ -8,7 +5,7 @@
 ![mermaid-diagram (1).png](mermaid-diagram%20%281%29.png)
 
 
-## Sobre o Projeto 📖
+## Sobre o Projeto 
 
 O projeto consiste em um sistema de consulta desenvolvido em Java, com o objetivo de reunir informações sobre o universo cinematográfico de O Senhor dos Anéis e O Hobbit, baseado nas obras de J. R. R. Tolkien.
 
@@ -16,23 +13,23 @@ A aplicação permite consultar informações sobre os filmes, personagens, acon
 
 O sistema utiliza um banco de dados MySQL para armazenar as informações e disponibilizá-las por meio de um menu interativo no terminal.
 
-## Filmes contemplados 🎬
+## Filmes contemplados 
 
 O sistema considera os seis filmes das duas trilogias, organizados em ordem cronológica da narrativa:
 
-**Trilogia O Hobbit 🏔️**
+**Trilogia O Hobbit **
 
 1. O Hobbit: Uma Jornada Inesperada (2012)
 2. O Hobbit: A Desolação de Smaug (2013)
 3. O Hobbit: A Batalha dos Cinco Exércitos (2014)
 
-**Trilogia O Senhor dos Anéis 💍**
+**Trilogia O Senhor dos Anéis **
 
 1. O Senhor dos Anéis: A Sociedade do Anel (2001)
 2. O Senhor dos Anéis: As Duas Torres (2002)
 3. O Senhor dos Anéis: O Retorno do Rei (2003)
 
-## Funcionalidades do Sistema ⚙️
+## Funcionalidades do Sistema 
 
 O sistema apresenta as seguintes opções de consulta:
 
@@ -45,7 +42,7 @@ O sistema apresenta as seguintes opções de consulta:
 7. **Consultar artefatos:** visualizar artefatos ou consultar os artefatos relacionados a um personagem.
 8. **Consultar relações:** visualizar as relações entre personagens ou pesquisar as relações de determinado personagem.
 
-## Estrutura do Projeto 📂
+## Estrutura do Projeto 
 
 O projeto foi organizado em pacotes para separar as responsabilidades de cada classe.
 
@@ -91,7 +88,7 @@ school.sptech
 
 *Observação: as entidades ficam diretamente no pacote `school.sptech` no projeto.*
 
-## Classes e suas Responsabilidades 🧩
+## Classes e suas Responsabilidades 
 
 ### Classes de Entidade
 
@@ -228,7 +225,7 @@ Representa a relação existente entre dois personagens.
 - Getters e setters.
 - `exibirRelacao()`: apresenta as informações sobre a relação entre os personagens.
 
-## Camada de Acesso aos Dados (DAO) 🗄️
+## Camada de Acesso aos Dados (DAO) 
 
 As classes DAO são responsáveis por realizar as consultas no banco de dados. Elas utilizam JDBC para executar comandos SQL e transformar os resultados em objetos Java.
 
@@ -282,7 +279,7 @@ As classes DAO são responsáveis por realizar as consultas no banco de dados. E
 - `listarTodas()`: consulta todas as relações entre personagens.
 - `listarPorPersonagem(Integer idPersonagem)`: consulta as relações de um personagem específico.
 
-## Camada de Serviço (Service) ⚙️
+## Camada de Serviço (Service) 
 
 ### Classe `EnciclopediaService`
 
@@ -308,7 +305,7 @@ Sua responsabilidade é organizar e disponibilizar os métodos de consulta utili
 - `listarRelacoes()`: retorna todas as relações entre personagens.
 - `listarRelacoesPorPersonagem(Integer idPersonagem)`: retorna as relações de um personagem.
 
-## Camada de Visualização (View) 💻
+## Camada de Visualização (View) 
 
 ### Classe `Menu`
 
@@ -331,7 +328,7 @@ Ela apresenta as opções disponíveis, recebe as escolhas e chama os métodos d
 - `consultarRelacoes()`: permite consultar todas as relações ou filtrar por personagem.
 - `lerInteiro(String mensagem)`: recebe um valor inteiro digitado pelo usuário e verifica se a entrada é válida.
 
-## Conexão com o Banco de Dados 🔌
+## Conexão com o Banco de Dados 
 
 ### Classe `ConexaoBanco`
 
@@ -341,7 +338,7 @@ Localizada no pacote `school.sptech.conexao`, é responsável por estabelecer a 
 
 - `conectar()`: utiliza `DriverManager.getConnection()` para estabelecer a conexão com o banco de dados. Caso ocorra um erro, apresenta a mensagem correspondente e retorna `null`.
 
-## Banco de Dados MySQL 🗃️
+## Banco de Dados MySQL 
 
 O banco de dados utilizado no projeto possui o nome:
 
@@ -370,7 +367,7 @@ Ele armazena as informações necessárias para o funcionamento da enciclopédia
 
 As tabelas possuem relacionamentos por meio de chaves primárias e estrangeiras, permitindo associar personagens aos filmes, eventos e artefatos, além de registrar as relações entre personagens.
 
-## Conceitos de Programação Orientada a Objetos utilizados 🧠
+## Conceitos de Programação Orientada a Objetos utilizados 
 
 **Encapsulamento:** os atributos das entidades são privados e o acesso é realizado por meio de getters e setters.
 
@@ -380,7 +377,7 @@ As tabelas possuem relacionamentos por meio de chaves primárias e estrangeiras,
 
 **Polimorfismo:** o método `exibirFicha()` é implementado de maneiras diferentes pelas classes que herdam de `Personagem`, permitindo que cada tipo apresente suas próprias informações.
 
-## Como executar o projeto? 🚀
+## Como executar o projeto? 
 
 1. Tenha o **Java JDK** e o **MySQL** instalados.
 2. Abra o projeto na IDE de sua preferência, como IntelliJ IDEA.
@@ -391,7 +388,7 @@ As tabelas possuem relacionamentos por meio de chaves primárias e estrangeiras,
 7. Execute a classe `Menu` ou a classe principal configurada para iniciar a aplicação.
 8. Utilize as opções exibidas no terminal para consultar as informações da Terra-média.
 
-## Tecnologias utilizadas 🛠️
+## Tecnologias utilizadas 
 
 - **Java:** desenvolvimento da aplicação e implementação da lógica do sistema.
 - **MySQL:** armazenamento das informações.
