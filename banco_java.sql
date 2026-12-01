@@ -1,6 +1,5 @@
-CREATE DATABASE cronicas_terra_media;
-
-USE cronicas_terra_media;
+CREATE DATABASE SenhorDosAneis;
+USE SenhorDosAneis;
 
 -- 1. TRILOGIAS
 CREATE TABLE trilogia (
