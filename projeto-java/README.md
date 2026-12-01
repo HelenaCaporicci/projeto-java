@@ -5,6 +5,4 @@
 
 ## **DIAGRAMA DE CLASSES**
 
-![mermaid-diagram (1).png](../../../../../Downloads/mermaid-diagram%20%281%29.png)
-
-
+![mermaid-diagram (1).png](mermaid-diagram%20%281%29.png)
